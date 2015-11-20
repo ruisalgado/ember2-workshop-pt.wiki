@@ -1,60 +1,68 @@
-This workshop let's you build an Ember 2 application. It's free and it's totally up to you to decide when to do it and how much time you want to spend on it.
+Este treinamento vai ensiná-lo a criar um aplicativo/aplicação em Ember 2. É um treinamento gratuito e você é que decide quanto o quer fazer, e quanto tempo quer gastar.
 
-To see what you will build during the workshop, have a look at the [live demo](http://kabisa-ember2-workshop.herokuapp.com/products).
+Veja um [demo](http://kabisa-ember2-workshop.herokuapp.com/products) do que você vai construir durante o treinamento.
 
-And since it's open source, you can even use this workshop as material for teaching others how to build applications with Ember.
+Como este treinamento é _open source_, você pode usar este material para ensinar outros a trabalhar com Ember.
 
-# Introduction
+# Introdução
 
-This repo is a small Ember.js application that you will build during a workshop written by me and [Jeroen](https://github.com/JeroenKnoops) for our company [Kabisa](http://www.kabisa.nl).
+Este repositório contém uma pequena app criada com Ember.js, que você vai construir durante o treinamento desenvolvido pelo [Patrick](https://github.com/bazzel) e [Jeroen](https://github.com/JeroenKnoops) para a nossa empresa, a [Kabisa](http://www.kabisa.nl). O treinamento foi gentilmente adaptado para português por mim, estando atualizado com o original para a seguintes versões:
 
-On the right you see an index with all the tags used for the exercises. Start with the [installation instructions](https://github.com/bazzel/ember2-workshop/wiki/001-Installation-Instructions) and then proceed with [01.0.0](https://github.com/bazzel/ember2-workshop/wiki/01.0.0-Render-List-Using-Fixtures), and so on.
+* [código](https://github.com/bazzel/ember2-workshop/tree/8b2ddcc065ff4c2f05ab042570cc799ae8a27715)
+* [wiki](https://github.com/bazzel/ember2-workshop/wiki/Home/5a0544c46f3784a9168965f573bc34790a806708)
 
-All exercises should be self-explaining, but you will learn more when you're accompanied by a more-experienced Ember.js developer as these pages do not or contain little information about the _why's_. It only describes the _how's_.
+Do lado direto você vê um índice com todas as _tags_ usadas nos exercícios. Comece com as [instruções de instalação](https://github.com/ruisalgado/ember2-workshop-pt/wiki/001-Installation-Instructions) e depois proceda para o primeiro exercício [01.0.0](https://github.com/ruisalgado/ember2-workshop-pt/wiki/01.0.0-Render-List-Using-Fixtures), e depois para os demais exercícios.
 
-# What you will learn
+Todos os exercícios deverão ser fáceis de compreender, no entanto você aprenderá mais se estiver acompanhado de alguém com experiência em Ember.js, pois os exercícios estão mais focados em explicar o _como_ do que o _porquê_ das coisas. 
 
-When you've completed all exercises you have built a fairly simple, but complete CRUD application including:
-* Rendering lists and single items using front-end first approach
-* Using nested resources
-* Edit and update items
-* Use bindings
-* Use hasMany and belongsTo associations
-* Switch adapters to use a back-end JSON api
-* Search and filter items
-* Create and use Ember components
-* Upload images
-* Use server side validation
+# O que você irá aprender
 
-# What you need to know
-We think that you should have at least web programming related skills for this workshop to be of any value. We expect that you're already familiair with some basic concepts in this field. So programming **PHP**, **Ruby on Rails** or another server-side web framework would be enough to get you started.
-At least some knowledge of **JavaScript** is expected, since we don't explain stuff like functions, closures, callbacks,  promises, etc. Knowledge of **HTML**, **CSS** and **Scss** will come in handy, but if you don't master these, don't worry.
-You don't have to know Ember.js to get started with this workshop. It would be good, however, to have some knowledge of some kind of MV* framework, preferably client-side, but this is no requirement.
+Quando você tiver completado todos os exercícios, você terá construído uma simples aplicação [CRUD](https://pt.wikipedia.org/wiki/CRUD) incluindo:
 
-# How long will it take
-Well, that all depends on the questions you have during the workshop, but depending on your skills, we expect that this can be accomplished by 4-5 hrs.
+* Renderização de listas de itens e itens isolados, com uma abordagem que começa pelo interface gráfico (_front-end first_)
+* Usando recursos simples e agregados
+* Editando e atualizando itens
+* Usando _bindings_
+* Usando associações de agregação (_hasMany_) e pertença (_belongsTo_)
+* Usando adaptadores que permitem ligar a um servidor que oferece uma interface em JSON
+* Pesquisando e filtrando itens
+* Criando e usando componentes Ember
+* Submetendo imagens
+* Aproveitando validação implementada pelo servidor
 
-You can still do the exercises in your own time, but then you might lookup some background information yourself. Nevertheless, we encourage everyone to read the wiki, whether you're joining some kind of workshop or not.
+# O que você precisa de saber
 
-# Before you start
+Para tirar algum proveito deste treinamento, você deverá ter algumas competências em programar para a _web_ - você deverá estar familiarizado com os conceitos básicos. 
+Saber programar em **PHP**, **Ruby on Rails** ou outro _framework_ orientado ao servidor deverá ser o suficiente para você começar.
+Você deverá ter algum conhecimento em **JavaScript**, porque será usado extensivamente no treinamento e não iremos explicar os seus conceitos, tais como funções, _closures_, _promises_, etc. Conhecimento de **HTML**, **CSS** e **Scss** também é uma vantagem - no entanto não se preocupe se não os dominar.
+Você não tem que saber Ember.js para começar com este treinamento. No entanto, seria interessante ter conhecimento prévio de algum _framework_ MV\*, preferencialmente _client-side_ (que corra exclusivamente no navegador).
 
-This application uses [Ember CLI](http://www.ember-cli.com/) and [Ruby on Rails](http://rubyonrails.org/). So you need to do some preparation in order to get started:
+# Quanto tempo demora o treinamento
+
+Tudo depende das suas capacidades, conhecimento prévio e das perguntas que surgem durante o treinamento. De um modo geral a expectativa é que consiga concluir o treinamento acompanhado em 4 a 5 horas.
+
+Sugerimos que leve o seu tempo para fazer os exercícios e ir fazendo pesquisas quando tem dúvidas. Sugerimos ainda que leia o wiki completo.
+
+# Antes de começar
+
+Você vai precisar do [Ember CLI](http://www.ember-cli.com/) e do [Ruby on Rails](http://rubyonrails.org/). Verifique que tem o necessário antes de começar:
 
 * [Ruby](https://www.ruby-lang.org/en/) 1.9+
 * [npm](https://www.npmjs.org/)
 * `npm install phantomjs -g`
 * `npm install -g ember-cli`
 * `npm install -g bower`
-* Install the [Ember Inspector](https://chrome.google.com/webstore/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)
+* Instale o [Ember Inspector](https://chrome.google.com/webstore/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)
 
-# Versions
+# Versões
 
-Since all tools used in the workshop update frequently, we list them here provided with the version used when writing these exercises:
+Todas as ferramentas usadas neste treinamento são atualizadas frequentemente. Aqui estão as versões que usamos quando criamos os exercícios:
+
 * Ember 2.0.1
 * Ember Data 2.0.0
 * Ember CLI 1.13.8
 * Ruby on Rails 4.2.4
 
-# Feedback
+# _Feedback_
 
-Any feedback, comments, improvements or others are welcome. For this send me an e-mail or report an issue or pull request.
+Sugestões, comentários, melhorias e quaisquer outras mensagens são sempre bem-vindas. Podem contactar-me por e-mail, ou melhor ainda criar um _issue_ ou _pull request_ no github.
