@@ -1,26 +1,26 @@
-Depending on the tag you're checking out, you need to do some front-end and back-end preperations.
+Dependendo da _tag_ que você fizer o _checkout_, você pode precisar fazer alguns preparativos tanto para executar o _backend_ como o _frontend_.
 
-> If you want to commit changes yourself or want to deploy the application to [[heroku|11.0.0-Build-and-Deploy-To-Heroku]], you need to fork this repo first.
+> Se você quiser guardar as suas próprias alterações ao código ou executar o aplicativo no [[heroku|11.0.0-Build-and-Deploy-To-Heroku]], você precisa fazer `fork` deste repositório.
 
-Make sure you your system satisfies the [prerequisites](https://github.com/bazzel/ember2-workshop#prerequisites).
+Confira que o seu sistema satisfaz cumpre os [requisitos](https://github.com/ruisalgado/ember2-workshop-pt#prerequisites).
 
-For all tags:
-* `git clone https://github.com/bazzel/ember2-workshop`
-* `cd ember2-workshop`
-* `git checkout <tag>` (`git tag` for a list of available tags)
+Instruções para todas as _tags_:
+* `git clone https://github.com/ruisalgado/ember2-workshop-pt`
+* `cd ember2-workshop-pt`
+* `git checkout <tag>` (`git tag` para listagem de _tags_ disponíveis)
 * `cd frontend`
 * `npm install`
 * `bower install`
 * `ember server`
 
-For tag 6.x.x and up:
-* `cd ember2-workshop/backend`
+Para tag 6.x.x e superiores:
+* `cd ember2-workshop-pt/backend`
 * `bundle install`
 * `bundle exec rake db:reset`
 * `bundle exec rails s`
-* To start your front end server run `ember server --proxy=http://localhost:3000` (i.o. `ember server`)
+* Para iniciar o servidor para o _frontend_: `ember server --proxy=http://localhost:3000`
 
-To test if you're application is running:
-* Visit your app at http://localhost:4200
+Para testar o aplicativo:
+* Visite [http://localhost:4200](http://localhost:4200)
 
-If the site shows up, you're ready to go.
+Se a página carregar, então você está pronto.
