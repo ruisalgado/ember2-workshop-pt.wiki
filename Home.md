@@ -11,7 +11,7 @@ Este repositório contém uma pequena app criada com Ember.js, que você vai con
 * [código](https://github.com/bazzel/ember2-workshop/tree/8b2ddcc065ff4c2f05ab042570cc799ae8a27715)
 * [wiki](https://github.com/bazzel/ember2-workshop/wiki/Home/5a0544c46f3784a9168965f573bc34790a806708)
 
-Do lado direto você vê um índice com todas as _tags_ usadas nos exercícios. Comece com as [instruções de instalação](https://github.com/ruisalgado/ember2-workshop-pt/wiki/001-Installation-Instructions) e depois proceda para o primeiro exercício [01.0.0](https://github.com/ruisalgado/ember2-workshop-pt/wiki/01.0.0-Render-List-Using-Fixtures), e depois para os demais exercícios.
+Do lado direto você vê um índice com todas as _tags_ usadas nos exercícios. Comece com as [instruções de instalação](https://github.com/ruisalgado/ember2-workshop-pt/wiki/001-Instru%C3%A7%C3%B5es-de-instala%C3%A7%C3%A3o) e depois proceda para o primeiro exercício [01.0.0](https://github.com/ruisalgado/ember2-workshop-pt/wiki/01.0.0-Renderizando-listas), e depois para os demais exercícios.
 
 Todos os exercícios deverão ser fáceis de compreender, no entanto você aprenderá mais se estiver acompanhado de alguém com experiência em Ember.js, pois os exercícios estão mais focados em explicar o _como_ do que o _porquê_ das coisas. 
 

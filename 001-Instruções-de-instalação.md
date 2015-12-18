@@ -1,6 +1,6 @@
 Dependendo da _tag_ que você fizer o _checkout_, você pode precisar fazer alguns preparativos tanto para executar o _backend_ como o _frontend_.
 
-> Se você quiser guardar as suas próprias alterações ao código ou executar o aplicativo no [[heroku|11.0.0-Build-and-Deploy-To-Heroku]], você precisa fazer `fork` deste repositório.
+> Se você quiser guardar as suas próprias alterações ao código ou executar o aplicativo no [[heroku|11.0.0-Instalar-o-aplicativo-no-Heroku]], você precisa fazer `fork` deste repositório.
 
 Confira que o seu sistema satisfaz cumpre os [requisitos](https://github.com/ruisalgado/ember2-workshop-pt#prerequisites).
 
