@@ -1,1 +1,1 @@
-If you have any questions, comments or anything else to point out, please report an issue or submit a pull request. Thanks for participating in this workshop.
+Se você tem alguma questão ou comentário por favor abra um _issue_ ou proponha um _pull request_. Para questões relacionadas com o código sugiro que abra diretamente no [repositório do Patrick](https://github.com/bazzel/ember2-workshop) pois eventualmente essas alterações chegarão à versão portuguesa. Obrigado por participar neste seminário.

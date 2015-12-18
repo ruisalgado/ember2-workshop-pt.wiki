@@ -1,4 +1,4 @@
-Este treinamento vai ensiná-lo a criar um aplicativo/aplicação em Ember 2. É um treinamento gratuito e você é que decide quanto o quer fazer, e quanto tempo quer gastar.
+Este treinamento vai ensiná-lo a criar um aplicativo/aplicação em Ember 2. É um treinamento gratuito e você é que decide quando o quer fazer, e quanto tempo quer gastar.
 
 Veja um [demo](http://kabisa-ember2-workshop.herokuapp.com/products) do que você vai construir durante o treinamento.
 
